@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Validation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <form onsubmit="validateResponse(event)">
+          <div>
+            <label>Email</label><br>
+            <input id="mailId" type="email" onchange="validateEmail()" >  
+            <p class="error" id="mail-error"></p>
+          </div>
+          <div>
+            <label>Password</label><br>
+            <input id="password" type="password" onchange="validatePassword()">
+            <p class="error" id="password-error"></p>
+          </div>
+          <p id="submit-status"></p>
+          <button type="submit">
+            Submit
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
